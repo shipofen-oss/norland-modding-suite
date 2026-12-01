@@ -1,0 +1,14 @@
+{
+  "$merge": {
+    "global_map": {
+      "trade_quests_chance": 0.65
+    }
+  },
+  "$math": [
+    {
+      "path": "global_map.ai_economy.initial_budget",
+      "mul": 1.25,
+      "round": "int"
+    }
+  ]
+}

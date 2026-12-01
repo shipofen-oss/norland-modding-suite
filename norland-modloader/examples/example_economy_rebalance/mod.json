@@ -1,0 +1,10 @@
+{
+  "id": "example_economy_rebalance",
+  "name": "Example: Economy & Events Rebalance",
+  "version": "1.0.0",
+  "author": "NorlandModding",
+  "description": "Demonstrates JSON merge patches, math glob rules, and localization CSV patching.",
+  "requires": [],
+  "conflicts": [],
+  "load_after": []
+}

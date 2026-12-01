@@ -1,0 +1,11 @@
+{
+  "id": "example_scripted_generator",
+  "name": "Example: Python Scripted Overhaul",
+  "version": "1.0.0",
+  "author": "NorlandModding",
+  "description": "Demonstrates ModScriptAPI for procedural multi-file edits.",
+  "requires": [],
+  "conflicts": [],
+  "load_after": ["example_economy_rebalance"],
+  "entry_script": "scripts/mod.py"
+}

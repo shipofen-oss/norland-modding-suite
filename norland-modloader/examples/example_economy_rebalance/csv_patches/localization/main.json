@@ -1,0 +1,9 @@
+{
+  "key_column": "Key",
+  "upsert": {
+    "mod.example_economy_rebalance.banner": {
+      "English": "Economy Rebalance Active",
+      "Russian": "Ребаланс экономики активен"
+    }
+  }
+}

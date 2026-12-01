@@ -1,0 +1,14 @@
+[
+  {
+    "glob": "building_constructor/buildings/*.json",
+    "patch": {
+      "$math": [
+        {
+          "path": "repair_cost_per_level.*",
+          "mul": 0.5,
+          "min": 1
+        }
+      ]
+    }
+  }
+]

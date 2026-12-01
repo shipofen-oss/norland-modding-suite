@@ -1,0 +1,8 @@
+# Ignore extracted game assets and Python caches
+extracted/
+output/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/

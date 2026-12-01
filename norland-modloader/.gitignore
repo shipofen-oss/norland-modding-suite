@@ -1,0 +1,11 @@
+# Ignore runtime state, backups, caches, build intermediates, and local extracted assets
+.norland_modloader_backup/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+native/bin/
+

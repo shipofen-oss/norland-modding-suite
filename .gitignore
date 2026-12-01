@@ -1,0 +1,16 @@
+extracted/
+output/
+.norland_modloader_backup/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+native/bin/
+*.dll
+*.exe
+*.obj
+*.lib
+*.exp
